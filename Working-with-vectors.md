@@ -9,4 +9,4 @@ vec2_t vec2();        // C++ only
 vec2_t vec2(float s); // C++ only 
 ```
 
-... Working in progress
+... working in progress ...
