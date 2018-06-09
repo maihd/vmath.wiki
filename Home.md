@@ -1,3 +1,3 @@
 Welcome to the vmath wiki!
 
->Content making is in progress.
+> There is not much information here. All things you need, can be found [here!](https://github.com/maihd/vmath)
